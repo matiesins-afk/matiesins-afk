@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Sofiia 👋
 
-<!--
-**matiesins-afk/matiesins-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Manual QA Engineer based in Wrocław, Poland.
 
-Here are some ideas to get you started:
+## Skills
+- Manual Testing
+- Functional Testing
+- Regression Testing
+- UI Testing
+- Exploratory Testing
+- API Testing (Postman)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+- Jira
+- TestRail
+- Redmine
+- GitLab
+- Postman
+- Chrome DevTools
+
+## Languages
+- English — Upper Intermediate
+- Polish — Intermediate
+- Ukrainian — Native
+
+## Contact
+LinkedIn: linkedin.com/in/sofiia-kulishova
